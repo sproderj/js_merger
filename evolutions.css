@@ -1,0 +1,196 @@
+@import url('https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap');
+
+
+body{
+    background-color:#0d0d0d;
+    height: 100vh;
+    font-family: 'Press Start 2P', monospace;
+    font-style: normal;
+    color: white;
+    text-align: center;
+    align-items: center;
+    justify-content: center;
+    display: auto;
+}
+
+header{
+    -ms-flex-align: center;
+    margin: 0em;
+}
+nav#jumptocontent a {position:absolute; left:-9999px; font-size: 2% !important}
+nav#jumptocontent a:focus {position:static; background-color:white}
+.rejtett {position:absolute; left:-9999px;}
+ nav{
+    padding: 0;
+    margin: 0;
+ }
+h1{
+    font-size: 250%;
+    letter-spacing: 0.1em;
+}
+
+main{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.container{
+    border: 0.2em solid cyan;
+    border-radius: 1em;
+    text-align: center;
+    background-color: #0d0d0d;
+    width: 25em;
+    padding-top: 3em;
+    padding-bottom: 3em;
+}
+
+label{
+    display: block;
+    margin: 4% 0 2%;
+    font-size: 100%;
+}
+
+input{
+    background-color: transparent;
+    border: 0.1em solid cyan;
+    border-radius: 0.5em;
+    color: white;
+    font-family: 'Press Start 2P', monospace;
+    font-style: normal;
+    font-size: 100%;
+    width: 8em;
+    text-align: center;
+    padding: 0.5em;
+}
+select{
+    background-color: transparent;
+    border: 0.1em solid cyan;
+    border-radius: 0.5em;
+    color: white;
+    font-family: 'Press Start 2P', monospace;
+    font-style: normal;
+    font-size: 100%;
+    width: 10em;
+    text-align: center;
+    padding: 0.5em;
+}
+button {
+    background-color: transparent;
+    border: 0.1em solid cyan;
+    border-radius: 0.5em;
+    color: white;
+    font-family: 'Press Start 2P', monospace;
+    font-style: normal;
+    font-size: 100%;
+    margin: 1em;
+    width: auto;
+    text-align: center;
+    padding: 0.5em;
+}
+
+button:hover,
+select:hover,
+input:hover {
+    background-color: cyan;
+    color: black;
+    cursor: pointer;
+}
+div{
+    margin: 2%;
+}
+
+div#playscreen{
+    display: flex;
+    flex-direction: row;
+}
+
+div#playerinfo{
+    width: 300px;
+    text-align: left;
+    padding: 5px;
+}
+
+div#points{
+    width: 300px;
+    padding: 5px;
+    text-align: left;
+    font-size: small;
+    word-spacing: 5px;
+}
+
+li{
+    list-style: none;
+    
+}
+
+div#leaderboard{
+    width: 16em;
+    padding: 5px;
+}
+
+
+aside{
+    flex-direction: column;
+    
+}
+
+.cell{
+    border: 0.2em solid cyan;
+    border-radius: 1em;
+    text-align: center;
+    background-color: #0d0d0d;
+    width: 55px;
+    height: 55px;
+    margin: 5%;
+}
+
+table{
+    margin: 2%;
+    width: 600px;
+    height: 600px;
+}
+
+img{
+    width: 45px;
+    height: 45px;
+}
+
+.technologieslogo{
+    border: 0.2em solid magenta;
+    border-radius: 1em;
+    text-align: center;
+    background-color: white;
+    width: 55px;
+    height: 55px;
+    margin: 5%;
+}
+
+.tooltip {
+    position: absolute;
+    background: rgba(255, 255, 255, 0.85);
+    color: rgb(0, 0, 0);
+    padding: 10px;
+    border-radius: 8px;
+    font-size: 14px;
+    max-width: 250px;
+    z-index: 100;
+    display: none;
+    pointer-events: none;
+}
+  
+.tooltip img {
+    width: 32px;
+    height: 32px;
+    margin: 2px;
+}
+
+.selected {
+    outline: 2px solid gold;
+}
+
+.game-over{
+    align-items: center;
+}
+
+  
